@@ -1,4 +1,4 @@
-# IMC Calculator 
+# BMI Calculator 
 
 This is a BMI Calculator, an app built with Flutter to calculate your Body Mass Index (BMI). 
 
